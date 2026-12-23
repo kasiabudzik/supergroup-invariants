@@ -1,0 +1,30 @@
+name = "Supergroups"
+defaultTargets = ["BereleProof"]
+allowNonModules = true
+moreLeanArgs = ["-DwarningAsError=true"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.37.0-rc2"
+
+[[lean_lib]]
+name = "BereleProof"
+srcDir = "berele-proof"
+roots = [
+  "Alternant", "Berele", "Bounds", "Cauchy", "CauchyDet", "CellProduct",
+  "Checks", "Contour", "Delta", "Frobenius", "Geometric", "HookSchur",
+  "Interpolation", "JozefiakPragacz", "Ordinary", "Pairing", "Poincare",
+  "Regular", "Rosas", "Series", "Shapes", "Stability", "Torus",
+]
+
+[[lean_lib]]
+name = "SingleIntegral"
+srcDir = "single-integral"
+roots = [
+  "Alternating", "ContourOrders", "FlagAction", "FlagBlock", "FlagCircle",
+  "FlagCrossing", "FlagDensity", "FlagDiagonal", "FlagFirst", "FlagForward",
+  "FlagInsert", "FlagIteration", "FlagKernel", "FlagMatching", "FlagMerge",
+  "FlagNormalization", "FlagOrder", "FlagReverse", "FlagStep", "FlagTest",
+  "FlagVacuum", "Interlaced", "Rectangular", "SingleProduct", "Unpaired",
+]
