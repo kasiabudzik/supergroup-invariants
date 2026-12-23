@@ -42,7 +42,7 @@ The product includes the cycles of length one.
 Take counterclockwise circles centered at zero. The paired radii interlace in the order
 
 ```math
-0<|u_1|<|v_1|<\cdots<|u_M|<|v_M|.
+0\lt |u_1|\lt |v_1|\lt \cdots\lt |u_M|\lt |v_M|.
 \qquad\text{(3)}
 ```
 
@@ -56,11 +56,11 @@ Z_{N\mid M}[f]
 &=\frac{1}{(N-M)!\,M!}
 \oint \prod_{i=1}^{N}\frac{du_i}{2\pi\mathrm{i}\,u_i}
       \prod_{j=1}^{M}\frac{dv_j}{2\pi\mathrm{i}\,v_j}
-\\ &\quad\times\prod_{\substack{M<a,b\le N\\a\ne b}}
+\\ &\quad\times\prod_{\substack{M\lt a,b\le N\\a\ne b}}
        \left(1-\frac{u_a}{u_b}\right)
        \prod_{a=M+1}^{N}\prod_{i=1}^{M}
        \frac{1-u_a/u_i}{1-u_a/v_i}
-\\ &\quad\times\prod_{1\le i<j\le M}
+\\ &\quad\times\prod_{1\le i\lt j\le M}
        \frac{(u_i-u_j)(v_i-v_j)}{(u_i-v_j)(v_i-u_j)}
        \prod_{j=1}^{M}\frac{1}{(1-u_j/v_j)(1-v_j/u_j)}
 \\ &\quad\times B_{N-M}(u,v)\,\mathrm{PE}\!\left[
@@ -97,7 +97,7 @@ For any $\varepsilon\gt 0$, an [explicit choice of contours](SingleProduct.lean#
 \begin{aligned}
 |u_j|&=1+(2j-1)\varepsilon,\qquad |v_j|=1+2j\varepsilon
 && (1\le j\le M),
-\\ |u_a|&=1+(2M+1)\varepsilon && (M<a\le N).
+\\ |u_a|&=1+(2M+1)\varepsilon && (M\lt a\le N).
 \end{aligned}
 \qquad\text{(5)}
 ```
@@ -125,8 +125,8 @@ The contour argument above proves that the single integral in (4) equals the sum
 **Proposition.** Suppose the circles are centered at zero and have pairwise distinct positive radii. The equal-rank formula holds for every sequence of cycle weights if and only if the radii occur in the order
 
 ```math
-0<|u_{\sigma(1)}|<|v_{\sigma(1)}|<\cdots
-  <|u_{\sigma(K)}|<|v_{\sigma(K)}|,\qquad \sigma\in S_K.
+0\lt |u_{\sigma(1)}|\lt |v_{\sigma(1)}|\lt \cdots
+  \lt |u_{\sigma(K)}|\lt |v_{\sigma(K)}|,\qquad \sigma\in S_K.
 \qquad\text{(7)}
 ```
 
